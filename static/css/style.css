@@ -229,7 +229,26 @@ section:nth-child(even) { background: var(--bg-alt); }
 .hero-affiliation {
   font-size: 0.95rem;
   color: rgba(255,255,255,0.6);
+}
+
+/* Publication venue line, linked to the journal DOI. */
+.hero-venue {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.9);
   margin-bottom: 20px;
+}
+.hero-venue a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(255,255,255,0.35);
+  text-underline-offset: 4px;
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+.hero-venue a:hover {
+  color: #fff;
+  text-decoration-color: rgba(255,255,255,0.9);
 }
 
 /* ===== Asset Links ===== */
@@ -843,6 +862,7 @@ section:nth-child(even) { background: var(--bg-alt); }
 @media (max-width: 480px) {
   .stats-grid { grid-template-columns: 1fr; }
   .hero-title { font-size: 1.4rem; }
+  .hero-venue { font-size: 0.92rem; }
   .stat-value { font-size: 1.8rem; }
   .nav-links { gap: 12px; }
   .nav-links a { font-size: 0.78rem; }
